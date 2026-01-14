@@ -9,3 +9,4 @@
 - [Add device](device_create.md)
 - [Set up sharing](contact_create.md)
 - [Share a note](share.md)
+- [Allow connections](sync.md)
