@@ -10,3 +10,4 @@
 - [Set up sharing](contact_create.md)
 - [Share a note](share.md)
 - [Allow connections](sync.md)
+- [Status](status.md)
