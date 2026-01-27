@@ -1,4 +1,4 @@
-# Welcome to the footnote wiki!
+# Welcome to the footnote.wiki wiki!
 
 ## Basic workflows
 
