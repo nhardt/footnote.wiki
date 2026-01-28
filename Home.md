@@ -1,6 +1,10 @@
 # Welcome to the footnote.wiki wiki!
 
-## Basic workflows
+## Foundations
+
+- [Trust](Trust.md)
+
+## Basic workflows (mostly outdated)
 
 - [Create a note](note_create.md)
 - [Create a footnote](link_create.md)
