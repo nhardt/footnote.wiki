@@ -15,3 +15,7 @@
 - [Share a note](share.md)
 - [Allow connections](sync.md)
 - [Status](status.md)
+
+## Test Plans
+
+- [Happy Path](happy_path.md)
