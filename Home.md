@@ -4,6 +4,10 @@
 
 - [Trust](Trust.md)
 
+## Test Plans
+
+- [Happy Path](happy_path.md)
+
 ## Basic workflows (mostly outdated)
 
 - [Create a note](note_create.md)
@@ -15,7 +19,3 @@
 - [Share a note](share.md)
 - [Allow connections](sync.md)
 - [Status](status.md)
-
-## Test Plans
-
-- [Happy Path](happy_path.md)
