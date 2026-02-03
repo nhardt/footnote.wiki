@@ -1,5 +1,3 @@
-# Welcome to the footnote.wiki wiki!
-
 ## Foundations
 
 - [Trust](Trust.md)
