@@ -1,5 +1,6 @@
 ## Foundations
 
+- [Premise](Premise.md)
 - [Trust](Trust.md)
 
 ## Test Plans
