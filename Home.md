@@ -1,4 +1,4 @@
-Footnote is a local-first, zero-cloud, peer sync tool for recording, sharing and analyzing data with colleagues, friends and family.
+Footnote is a local-first, zero-cloud, not taking tool for recording and sharing notes with colleagues, friends and family.
 
 ## Foundations
 
