@@ -1,6 +1,7 @@
+Footnote is a local-first, zero-cloud, peer sync tool for recording, sharing and analyzing data with colleagues, friends and family.
+
 ## Foundations
 
-- [Premise](Premise.md)
 - [Trust](Trust.md)
 
 ## Test Plans
