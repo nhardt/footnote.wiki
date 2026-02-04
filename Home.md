@@ -6,7 +6,7 @@ Footnote is a local-first, zero-cloud, not taking tool for recording and sharing
 
 ## Test Plans
 
-- [Happy Path](Test:-Happy-Path-E2E.md)
+- [Happy Path](Test-Happy-Path-E2E.md)
 
 ## Basic workflows (mostly outdated)
 
